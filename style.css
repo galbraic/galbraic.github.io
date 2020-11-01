@@ -1,7 +1,7 @@
 body {
- max-width: 960px;
+ max-width: 1200px;
  min-width: 960px;
- width: 960px;
+ width: 1200px;
  padding: 12px 20px 12px 20px;
  color: #000;
  background: #fff;
@@ -10,7 +10,7 @@ body {
 /* Typeface and Text Size */
 body {
  font-family: Verdana, Helvetica, Arial, sans-serif;
- font-size: 0.65em;
+ font-size: 0.9em;
  line-height: 1.3em;
 }
 p { margin: 0px 0px 12px 0px; }
@@ -55,7 +55,7 @@ li { margin-bottom: 2px; }
 #info div { margin-top: 25px; }
 #name {
  font-variant: small-caps;
- font-size: 1.5em;
+ font-size: 1.7em;
  margin-top: -1px;
  letter-spacing: 0.065em;
 }
@@ -73,26 +73,26 @@ li { margin-bottom: 2px; }
 /* Project Entries */
 .entry {
  clear: both;
- height: 100px;
- margin-bottom: 10px;
+ height: 160px;
+ margin-bottom: 6px;
  /*overflow: hidden;*/
 }
 entry1 {
  clear: both;
  height: 110px;
- margin-bottom: 10px;
+ margin-bottom: 6px;
  /*overflow: hidden;*/
 }
 .entry2 {
  clear: both;
- height: 444px;
- margin-bottom: 10px;
+ height: 224px;
+ margin-bottom: 6px;
  /*overflow: hidden;*/
 }
 .entry3 {
  clear: both;
- height: 444px;
- margin-bottom: 10px;
+ height: 214px;
+ margin-bottom: 6px;
  /*overflow: hidden; add 40*/
 }
 .entry img {
